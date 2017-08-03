@@ -6,6 +6,8 @@ This project is based on this awesome Cube demo built by LunarG
 ## What's Different?
 * Ray tracing
   * This project draws the cube using ray-tracing instead of rasterizing the mesh
+* Camera transform
+  * This project transforms camera instead of cube
 * More modern C++ usage
   * This project tries to utilize modern C++ features more often
 * Usage of well-established C++ libraries for cleaner code and cross-platform support
